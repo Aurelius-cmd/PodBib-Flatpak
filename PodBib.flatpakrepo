@@ -1,0 +1,5 @@
+[Flatpak Repo]
+Title=PodBib
+Url=https://raw.githubusercontent.com/Aurelius-cmd/PodBib-Flatpak/main/repo
+DefaultBranch=stable
+GPGKey=mDMEaxxL5xYJKwYBBAHaRw8BAQdAJIwOIkYdfkdSrlPchLTO8HJcxQGj8bIyafoceVmdmUy0FlBvZEJpYiBGbGF0cGFrIFVwZGF0ZXOIkAQTFggAOBYhBF7vmCMq4/PIXDcROLtY/UbtrPA2BQJrHEvnAhsDBQsJCAcCBhUKCQgLAgQWAgMBAh4BAheAAAoJELtY/UbtrPA2hGQBANsSOUgOoh9/xpmWOWr7yFor5XaytcRBzF4EXA24muvFAP42r07kiO806NJkOVgpFK8WY5x39ajLUpeMzqiMouRGDg==
