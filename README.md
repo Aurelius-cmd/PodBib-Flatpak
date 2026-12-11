@@ -1,6 +1,6 @@
 # PodBib für Linux
 
-Dieses Repository stellt signierte Flatpak-Pakete für Linux x86-64 bereit.
+Dieses Repository stellt signierte Flatpak-Pakete für Linux x86-64 bereit. [Installationsdatei herunterladen](https://github.com/Aurelius-cmd/PodBib-Flatpak/releases/download/install/PodBib.flatpakref)
 
 ```sh
 flatpak install --user https://raw.githubusercontent.com/Aurelius-cmd/PodBib-Flatpak/main/PodBib.flatpakref
